@@ -35,3 +35,5 @@ These were typed live questions, not saved examples. The record does not capture
 - `git diff --check`: passed.
 
 No claim is made that every external URL or fragment was automatically checked. Public app checks are independent of the mocked local tests. No secrets appear in the committed screenshots, captures, or record.
+
+- Added an explicit Build section ID after discovering the default heading slug differed from the submission fragment. Rebuilt and verified `id="build-review-december-1-2026"` exists in the generated overview HTML. Internal link check still passes (191 references).

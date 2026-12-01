@@ -62,7 +62,7 @@ Megan chose the application focus, intended users, initial camera/topics, vector
 
 Megan checked the app’s night-sky settings against the original Acadia article and confirmed they match. She also noticed an unrelated moving-water passage and confusing source-link labels. [Verification record, decision and planned improvements](./experiments.md#personal-source-verification). This specific personal check is complete; broader research verification is not claimed.
 
-## Build review — December 1, 2026
+## Build review — December 1, 2026 {#build-review-december-1-2026}
 
 **2. RAG app + technical research**
 
