@@ -221,3 +221,7 @@ The separate Compose project uses 0.25 CPU and a 192 MiB cap on the existing cou
 ## Reviewer-requested source trace — executed November 17
 
 [Read the original passage → chunk metadata → live retrieval → supported answer trace and handheld evaluation](./source-trace). Both bounded live checks passed; the irrelevant waterfall retrieval remains documented. No Canon source was imported for these checks.
+
+## Build recovery and live checks — December 1, 2026
+
+The first public supported request failed while the Qdrant free cluster was suspended. Megan resumed it; the repeated supported question and exact handheld EOS R1 refusal then passed bounded live browser checks. [Full Build review and linked raw evidence](./overview#build-review-december-1-2026). No app code, corpus, or credential change was required for the recovery.

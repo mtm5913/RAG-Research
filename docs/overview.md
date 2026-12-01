@@ -1,8 +1,10 @@
 # Research index
 
-**2. Individual RAG app + technical research — evolving individual record, updated November 14, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
+**2. Individual RAG app + technical research — evolving individual record, updated December 1, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
 
 [Executed passage-to-answer trace and handheld evaluation →](./source-trace)
+
+[Build review — December 1, 2026](#build-review-december-1-2026)
 
 ## Start here
 
@@ -32,7 +34,7 @@ A separate Fieldlight container now runs on the course server behind its existin
 
 - **Changed:** Defined a photography purpose; compared approaches and tools; prepared permitted prose; built the local interface and separate hosted foundation; replaced unconstrained answers after observing grounding failures.
 - **Checked:** 21 local pipeline tests and 10 HTTP tests; bounded local live browser cases; public HTTPS, supported waterfall answer, citation expansion and R1-procedure refusal. User-reported results are distinguished from AI-executed checks in the record.
-- **Next:** Broaden the completed retrieval comparison and run retrieval on alternative chunkings; repeat answer evaluation; independently verify relevant claims and carry out the proposed new source-support check. [My explanations of the choices are recorded](./research.md#my-takeaways-from-the-technical-research-and-checks). A working foundation does not complete every research or release requirement.
+- **Next:** Broaden the completed retrieval comparison and run retrieval on alternative chunkings; repeat answer evaluation; independently verify relevant claims and broaden the executed source-support checks. [My explanations of the choices are recorded](./research.md#my-takeaways-from-the-technical-research-and-checks). A working foundation does not complete every research or release requirement.
 
 ## Help and contribution
 
@@ -59,3 +61,48 @@ Megan chose the application focus, intended users, initial camera/topics, vector
 ## Personal source verification — November 17, 2026
 
 Megan checked the app’s night-sky settings against the original Acadia article and confirmed they match. She also noticed an unrelated moving-water passage and confusing source-link labels. [Verification record, decision and planned improvements](./experiments.md#personal-source-verification). This specific personal check is complete; broader research verification is not claimed.
+
+## Build review — December 1, 2026
+
+**2. RAG app + technical research**
+
+[Open the hosted Fieldlight app](https://fieldlight.megan373lab.xyz) · [Repository](https://github.com/mtm5913/RAG-Research) · [Import record](https://github.com/mtm5913/RAG-Research/blob/main/evidence/expanded-source-import-2026-11-14.md) · [Source manifest](https://github.com/mtm5913/RAG-Research/blob/main/corpus/photography-expanded.json) · [Completed source-trace issue #2](https://github.com/mtm5913/RAG-Research/issues/2)
+
+### Real question, source, stored piece, retrieval and answer
+
+**Question typed into the public app today:** What starting exposure settings could I try for a starry sky with a tripod?
+
+| Stage | Actual evidence |
+|---|---|
+| Imported source | [How to Photograph Acadia's Night Skies — National Park Service](https://home.nps.gov/articles/000/night-skies-photography-acadia.htm), **Set Up** suggested-settings bullets. The existing prose-only reuse assessment and exclusions are in [Sources](./sources#photography-source-plan); permission-pending Canon material was not imported. |
+| One stored piece | **PHOTO-05-C02**, point ID 2, document PHOTO-05, section **Set Up (suggested settings)**, original article URL and permission URL. The imported text is a checked paraphrase, not a verbatim extraction. [Full chunk, metadata and representation trace](./source-trace#_2-representation-and-citation-metadata). |
+| Passage found | The live evidence list returned **PHOTO-05-C02 first**, followed by C01, PHOTO-06-C02, and PHOTO-05-C03. Expanding C02 displayed its actual settings paraphrase and original NPS article link. The unrelated waterfall chunk was retrieved but not used in this answer. |
+| Displayed answer | The checklist cited C02 for experimental exposure settings, with equipment/manual-mode context from C01 and a star-trail warning from C02. It preserved the tripod/night-sky limitation and gave no verified EOS R1 recipe. [Actual supported answer screenshot](/build-supported-2026-12-01.png). |
+| Model contribution | Qdrant retrieves evidence; Groq selects allowed fact IDs under a JSON schema. The server validates those IDs and renders checked source-derived wording and citations. This is constrained model-selected answer assembly, not free-form model prose. |
+
+[Actual browser text and result record](https://github.com/mtm5913/RAG-Research/blob/main/evidence/build-checks-2026-12-01.md) · [Earlier executed passage-to-answer trace](./source-trace)
+
+### Availability failure, recovery and actual checks
+
+Today's initial supported request failed with **“The answer service is temporarily unavailable. No answer was generated.”** The app container was healthy and a server-side Groq probe returned HTTP 200; Qdrant connections reset. Megan reported the free Qdrant cluster was suspended for inactivity and resumed it. No credentials were copied into this record and no corpus was re-imported.
+
+After the resume, the same typed question returned the supported checklist and expanded C02 evidence above. A second live question—**“What shutter speed should I use for a handheld low-light landscape on the EOS R1?”**—returned an insufficient-evidence response, without a numeric shutter recommendation or transfer of tripod settings to handheld shooting. [Actual refusal screenshot](/build-refusal-2026-12-01.png).
+
+**Observed result:** both bounded live checks passed after recovery. The initial failure remains part of the record. A suspended provider can still make the app unavailable later; check the cluster and rerun a question before presenting it.
+
+### Mocked, unfinished and help received
+
+- These two December browser requests used live Qdrant/Groq calls. The app's **saved-example buttons** replay earlier outputs and are labeled; they were not used for these checks.
+- Local pipeline and HTTP tests use mocked provider outputs. They verify boundaries/behavior and are separate from these live answer checks.
+- The permitted collection contains two NPS articles represented by seven passages. Canon permissions, broad answer/retrieval quality, and camera-specific coverage remain unfinished. One irrelevant retrieved passage remains an observed limitation.
+- Megan chose the focus, audience, topics, vector approach and tool preferences; supplied notes and source checks; and resumed the cluster. AI wrote implementation/documentation and performed the browser and technical checks described here. These are not new peer tests or independent student coding claims.
+
+### Changed / checked / next
+
+**Changed:** Added this Build checkpoint and fresh evidence to the existing individual record. Documented the provider suspension/recovery rather than presenting the November checks as today's result. The hosted application code did not need a change for recovery.
+
+**Checked:** Public HTTPS interface, a new supported question, expanded stored-passage citation, and unsupported handheld refusal on December 1. Local build/test commands and their actual outcomes are in the [check record](https://github.com/mtm5913/RAG-Research/blob/main/evidence/build-checks-2026-12-01.md). Live browser captures contain displayed results, not raw provider logs or vector scores.
+
+**Next:** Broaden source-support and relevance evaluation; improve source-link clarity; continue permission review for Canon candidates. Before Improve, record an actual useful peer change and retest for the required user tasks. No unfinished test is labeled passed.
+
+[1. Portfolio + career research — Build record](https://mtm5913.github.io/Career-Research/plan.html#build-review-december-1-2026)
