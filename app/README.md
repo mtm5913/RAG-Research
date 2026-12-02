@@ -2,6 +2,17 @@
 
 Separate from the VitePress research site. Python standard library only; no install needed.
 
+**Current hosted prototype:** https://fieldlight.megan373lab.xyz . Local startup instructions below remain useful; historical statements about pending deployment/strict-mode checks are superseded by the dated [December 2 Checked Release evidence](../evidence/checked-release-2026-12-02.md).
+
+## Checked Release reproduction
+
+1. Check out the [tested source baseline](https://github.com/mtm5913/RAG-Research/tree/d672fc5eca0a35794f4dd66d058da553eec8509d), or inspect the current checkpoint's changes separately. Use Python 3.13 for the app; no third-party Python packages are required.
+2. For a fresh permitted corpus, run `python3 scripts/import-expanded-photography.py` from the repository root and enter the existing Qdrant key privately. It upserts seven stable IDs from `corpus/photography-expanded.json` using MiniLM-L6-v2 cloud inference, 384 dimensions and Cosine distance. A compatible Qdrant cluster with inference enabled is required. Review source permissions before importing any new document. No provider key belongs in GitHub or a browser form.
+3. Run `python3 app/server.py --live`, enter Qdrant/Groq keys privately and open `http://127.0.0.1:8765`. Groq must support the configured `openai/gpt-oss-120b` strict schema. Credentials stay in this process's memory. For offline saved-example preview, omit `--live`; that is not live QA.
+4. Ask the supported tripod starry-sky question and unsupported handheld EOS R1 question from the [actual check record](../evidence/checked-release-2026-12-02.md). Expand each citation and compare it with the original, including conditions. Do not mark your own rerun passed until you observe it.
+5. For local mock checks run `python3 scripts/test-rag-pipeline.py` and `python3 app/test_server.py`. For the documentation site use Node 24, pnpm 11.25.0, `pnpm install --frozen-lockfile` and `pnpm run check`.
+6. Existing course-server operators can follow the [scoped hosted verification steps](./deploy/README.md#checked-release-operations). A new deployment needs the DNS, private credential files and proxy prerequisites below; cloning the repo does not provide provider accounts, keys or course-server access.
+
 ## Start
 
 From the RAG-Research folder:

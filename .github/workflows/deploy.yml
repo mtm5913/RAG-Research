@@ -23,6 +23,10 @@ jobs:
           node-version: 24
           cache: pnpm
       - uses: actions/configure-pages@v5
+      - name: Check constrained answer pipeline (mock providers)
+        run: python3 scripts/test-rag-pipeline.py
+      - name: Check HTTP boundaries (mock providers)
+        run: python3 app/test_server.py
       - run: pnpm install --frozen-lockfile
       - run: pnpm run check
       - uses: actions/upload-pages-artifact@v3

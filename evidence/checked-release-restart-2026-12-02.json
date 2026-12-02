@@ -1,0 +1,78 @@
+{
+  "utc": "2026-12-02T21:24:35.701303+00:00",
+  "environment": "hosted course server + Qdrant Cloud",
+  "mode": "restart-check",
+  "release_directory": "/home/deploy/fieldlight/releases/b760607c9310",
+  "deployed_files_sha256": {
+    "app/server.py": "7d9db4382c97e26480012a1cd7d6e6cc93c6d75a67bfe44a46e38751ac7f93e1",
+    "scripts/ask-photography.py": "1706fb537514bb997b8d877ffdb97896999e47d003239f915f1fadc6ecca66b6",
+    ".local-corpus.json": "cdcd30dc0ba21bc67b3bb247092e348a48a743e623d999c65533617f6479b1f3"
+  },
+  "secret_file_modes": {
+    "qdrant_key": "0o600",
+    "groq_key": "0o600"
+  },
+  "runtime_before": {
+    "container_id": "3d82e773b48b",
+    "started_at": "2026-11-15T03:04:52.090057191Z",
+    "health": "healthy",
+    "image_id": "sha256:74697dadd9236a1a8ae07f185fae38dc2aa7ffc110a4765b92e20ba1524534bb",
+    "restart_count": 0
+  },
+  "before": {
+    "count": 7,
+    "point_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "source_ids": [
+      "PHOTO-05-C01",
+      "PHOTO-05-C02",
+      "PHOTO-05-C03",
+      "PHOTO-06-C01",
+      "PHOTO-06-C02",
+      "PHOTO-06-C03",
+      "PHOTO-06-C04"
+    ],
+    "payload_sha256": "81bb82ba469463b18088697852a68e2e736025ad154e125fdc207668a7a62c11",
+    "points_with_vectors_sha256": "6ea73e836c0cb071a951cde69988dbf37adde3c5de2612e7b8059a62cb691308"
+  },
+  "runtime_after": {
+    "container_id": "3d82e773b48b",
+    "started_at": "2026-12-02T21:24:46.827298678Z",
+    "health": "healthy",
+    "image_id": "sha256:74697dadd9236a1a8ae07f185fae38dc2aa7ffc110a4765b92e20ba1524534bb",
+    "restart_count": 0
+  },
+  "after": {
+    "count": 7,
+    "point_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "source_ids": [
+      "PHOTO-05-C01",
+      "PHOTO-05-C02",
+      "PHOTO-05-C03",
+      "PHOTO-06-C01",
+      "PHOTO-06-C02",
+      "PHOTO-06-C03",
+      "PHOTO-06-C04"
+    ],
+    "payload_sha256": "81bb82ba469463b18088697852a68e2e736025ad154e125fdc207668a7a62c11",
+    "points_with_vectors_sha256": "6ea73e836c0cb071a951cde69988dbf37adde3c5de2612e7b8059a62cb691308"
+  },
+  "same_payloads": true,
+  "same_points_and_vectors": true,
+  "status": "passed"
+}

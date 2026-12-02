@@ -1,5 +1,11 @@
 # Sources & tutorials
 
+## Checked Release permission review — December 2 {#checked-release-permissions-2026-12-02}
+
+AI reopened the [NPS Ownership policy](https://www.nps.gov/aboutus/disclaimer.htm#ownership), [Acadia night-sky article](https://home.nps.gov/articles/000/night-skies-photography-acadia.htm) and [Beginner's Photography Guide](https://home.nps.gov/articles/photographyguide.htm). The policy generally permits reuse of NPS-created government material, with third-party and protected-mark exceptions. Acadia identifies ranger guidance; no separate third-party attribution to the landscape prose was observed. This retains the existing limited instructional-prose assessment, not a blanket license or individual written permission.
+
+The imported manifest remains seven **text paraphrases only** with original/permission URLs. All photographs, captions and logos are excluded, including separately credited images on both pages. Canon candidates remain linked research references; no permission-cleared Canon import is claimed. [Actual permission/citation check and limitations](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-2026-12-02.md#permissions-rechecked-december-2) · [Restart/reimport and live results](./overview#checked-release-2026-12-02). Older pending-status notes below retain their historical scope; dated executed records supersede pending browser/deployment statements.
+
 ## Course research handout
 
 [Open or download the RAG research handout (PDF)](/handouts/RAG.pdf)

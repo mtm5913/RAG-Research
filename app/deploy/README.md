@@ -2,6 +2,26 @@
 
 Deployed at https://fieldlight.megan373lab.xyz . Public HTTPS, supported answer, citation expansion and insufficient-evidence response verified. The staging/setup notes below describe the reproducible procedure. Existing repositories and services were not changed.
 
+## Checked Release operations
+
+**December 2 status:** existing Fieldlight was restarted and returned healthy; seven remote Qdrant passages and vectors persisted. Identical-manifest reimport kept seven points without duplicates. [Actual dated records and version hashes](../../evidence/checked-release-2026-12-02.md). The pending-DNS/provider statements below describe the earlier staging state, not today's status. No new deployment is needed to run the existing app.
+
+From the current repository root, an operator with the existing trusted SSH identity can run:
+
+```sh
+python3 scripts/check-hosted-release.py --output /tmp/fieldlight-inspect.json
+python3 scripts/check-hosted-release.py --restart-check --output /tmp/fieldlight-restart.json
+python3 scripts/check-hosted-release.py --repeat-import --output /tmp/fieldlight-reimport.json
+```
+
+The first command is read-only. The second restarts **only Fieldlight's app**, briefly interrupting it; it does not restart the shared proxy, other applications or Qdrant. The third executes the existing importer in a temporary server folder and upserts only its seven existing manifest IDs. Its activation marker is temporary; deployed activation stays unchanged. Review the manifest first if it has changed since this checkpoint. The server-side Qdrant key is read in memory and never returned. Results include counts, checksums, health, timestamps, file modes and image/file hashes, not credentials or vector values.
+
+These commands require this owner's course-server SSH access and configured provider files; they are not an anonymous setup path. For a new environment use the package builder `python3 app/deploy/build-package.py`, inspect its explicit credential-free file list, then provision the Compose/proxy/DNS prerequisites described below. Adapt paths for your own server; do not rerun the finishing helper against an unrelated deployment.
+
+After a restart, reopen the HTTPS app in a fresh tab (its request token is per process) and repeat both live questions. A healthy container alone does not prove Qdrant/Groq availability. App restart persistence is distinct from provider restart, backup restore or disaster recovery, which were not tested.
+
+## Historical staging and first-deployment procedure
+
 - Target hostname: `fieldlight.megan373lab.xyz`
 - Course-server IPv4: `137.184.201.122`
 - Separate root: `/home/deploy/fieldlight`

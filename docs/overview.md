@@ -1,6 +1,8 @@
 # Research index
 
-**2. Individual RAG app + technical research — evolving individual record, updated December 1, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
+**2. Individual RAG app + technical research — evolving individual record, updated December 2, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
+
+[Checked Release — December 2: restart, repeat import, live questions, citations, permissions, setup and version](#checked-release-2026-12-02)
 
 [Executed passage-to-answer trace and handheld evaluation →](./source-trace)
 
@@ -106,3 +108,31 @@ After the resume, the same typed question returned the supported checklist and e
 **Next:** Broaden source-support and relevance evaluation; improve source-link clarity; continue permission review for Canon candidates. Before Improve, record an actual useful peer change and retest for the required user tasks. No unfinished test is labeled passed.
 
 [1. Portfolio + career research — Build record](https://mtm5913.github.io/Career-Research/plan.html#build-review-december-1-2026)
+
+## Checked Release — December 2, 2026 {#checked-release-2026-12-02}
+
+**2. RAG app + technical research.** [Hosted Fieldlight](https://fieldlight.megan373lab.xyz) · [Repository and version](https://github.com/mtm5913/RAG-Research/tree/d672fc5eca0a35794f4dd66d058da553eec8509d) · [Setup steps](https://github.com/mtm5913/RAG-Research/blob/main/app/README.md#checked-release-reproduction) · [Detailed executed checks](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-2026-12-02.md).
+
+| Environment / actual check | Result and traceable evidence |
+| --- | --- |
+| **Hosted course server + Qdrant: app restart** | Only Fieldlight restarted, changed start timestamp, healthy afterward. All seven IDs, payloads and vectors remained identical. [Before/after counts and checksums](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-restart-2026-12-02.json). Qdrant is remote persistent storage; no Qdrant restart/backup recovery was tested. |
+| **Hosted course server + Qdrant: repeat import** | Original importer re-upserted the same manifest IDs: still seven points, identical payload/vector hashes, no duplicates. Temporary verification-folder activation only; deployed activation unchanged. [Raw result](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-reimport-2026-12-02.json). |
+| **Hosted public app: supported question** | Typed “What starting exposure settings could I try for a starry sky with a tripod?” Live checklist cited C01/C02, retained tripod/experimental context. Expanded C02 showed the retrieved paraphrase and correct original article. [Actual screenshot](/checked-release-supported-2026-12-02.jpg). |
+| **Hosted public app: unsupported question** | Typed “What shutter speed should I use for a handheld low-light landscape on the EOS R1?” Live insufficient-evidence response without invented numeric advice. [Actual screenshot](/checked-release-refusal-2026-12-02.jpg). |
+| **Source/citation and permissions review** | Reopened original NPS prose and ownership policy; C01/C02 support checked against equipment/setup sections. Retained limited-prose reuse assessment; excluded photos/captions/logos. Canon remains permission-pending and unimported. [Sources](./sources#checked-release-permissions-2026-12-02). |
+| **Local computer** | 21 mocked pipeline checks and 10 local HTTP checks passed. Production documentation build/link results are in the detailed execution record. Initial restricted port failure and corrected test invocation are disclosed there. |
+| **CI — GitHub Actions** | Workflow now runs those same mock tests plus production build/internal-link validation. [Actual runs](https://github.com/mtm5913/RAG-Research/actions). CI does not call live providers or establish hosted persistence. |
+
+### Version, setup and limits
+
+The hosted server/pipeline file hashes match the linked application source baseline; its image/release identifiers are recorded in the [raw inspection](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-inspect-2026-12-02.json). [Local instructions](https://github.com/mtm5913/RAG-Research/blob/main/app/README.md#checked-release-reproduction) distinguish preview from live mode; [server instructions](https://github.com/mtm5913/RAG-Research/blob/main/app/deploy/README.md#checked-release-operations) explain the scoped restart/reimport and private prerequisites. Provider credentials stayed on the server; existing files were mode 0600.
+
+**Observed limits:** one irrelevant waterfall passage was retrieved but not used. Groq selects known fact IDs; server-rendered checklist wording comes from checked paraphrases. Citation support was inspected for this example, not every possible answer. Saved examples replay earlier results; local/CI provider responses are mocked. No provider restart, backup restoration, camera connection, R1-specific coverage or new peer test is claimed.
+
+**Changed:** Added dated restart/reimport/live evidence, repeatable operator checks, clearer setup/version instructions and existing test suites to CI. Hosted application code stayed unchanged.
+
+**Checked:** Actual results above were executed by AI, with source facts, judgments, mock checks and live observations separated. Megan supplied the app choices and learning notes; AI implemented the app and executed these checks.
+
+**Next:** Broaden retrieval relevance/source-support questions, maintain the source-permission assessment, and record a real useful peer change and retest at Improve.
+
+[1. Portfolio + career research — Checked Release record](https://mtm5913.github.io/Career-Research/plan.html#checked-release-december-2-2026)
