@@ -61,7 +61,7 @@ These tests check constrained selection/conditionality/refusal and HTTP boundari
 
 ## CI
 
-The [workflow](../.github/workflows/deploy.yml) now runs the existing 21 pipeline and 10 HTTP tests before its production build/link check. Actual run status is linked from the individual record after publication. CI uses mocked providers; it does not establish hosted persistence or live-answer correctness.
+The [workflow](../.github/workflows/deploy.yml) now runs the existing 21 pipeline and 10 HTTP tests before its production build/link check. **Actual [CI run 46975588273](https://github.com/mtm5913/RAG-Research/actions/runs/46975588273) for commit 77358be passed**: both mock-test steps, production build/link validation and Pages deployment succeeded. [Captured job/step outcomes](./checked-release-ci-2026-12-02.json). CI uses mocked providers; it does not establish hosted persistence or live-answer correctness.
 
 ## Contribution and next
 

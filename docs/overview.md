@@ -121,7 +121,7 @@ After the resume, the same typed question returned the supported checklist and e
 | **Hosted public app: unsupported question** | Typed “What shutter speed should I use for a handheld low-light landscape on the EOS R1?” Live insufficient-evidence response without invented numeric advice. [Actual screenshot](/checked-release-refusal-2026-12-02.jpg). |
 | **Source/citation and permissions review** | Reopened original NPS prose and ownership policy; C01/C02 support checked against equipment/setup sections. Retained limited-prose reuse assessment; excluded photos/captions/logos. Canon remains permission-pending and unimported. [Sources](./sources#checked-release-permissions-2026-12-02). |
 | **Local computer** | 21 mocked pipeline checks and 10 local HTTP checks passed. Production documentation build/link results are in the detailed execution record. Initial restricted port failure and corrected test invocation are disclosed there. |
-| **CI — GitHub Actions** | Workflow now runs those same mock tests plus production build/internal-link validation. [Actual runs](https://github.com/mtm5913/RAG-Research/actions). CI does not call live providers or establish hosted persistence. |
+| **CI — GitHub Actions** | **Passed:** [exact run 46975588273, commit 77358be](https://github.com/mtm5913/RAG-Research/actions/runs/46975588273): existing mock pipeline/HTTP tests, production build/link validation and Pages deployment. [Captured outcomes](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-ci-2026-12-02.json). CI does not call live providers or establish hosted persistence. |
 
 ### Version, setup and limits
 
