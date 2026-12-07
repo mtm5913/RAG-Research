@@ -1,10 +1,10 @@
 # Improve: evidence panel — December 6, 2026 (Eastern)
 
-**Useful fix deployed; AI-operated same-question checks passed. Daniel's personal walkthrough/retry is still pending. Do not mark Improve complete from this record alone.**
+**UI defect resolved and peer co-review/retry completed. Megan clarified December 7 that Daniel checked alongside AI. Browser operation remains attributed to AI; independent solo operation is not claimed.**
 
 ## Feedback and its provenance
 
-[RAG issue #3](https://github.com/mtm5913/RAG-Research/issues/3), opened by `dan38-cmyk` at `2026-12-07T02:49:18Z` (December 6 Eastern), reports two live questions and identifies a misleading evidence panel. The issue explicitly says AI operated the test browser at Daniel's request. It does not claim Daniel personally performed the walkthrough, or that a post-fix retry had occurred. Preserve that distinction; this is an actual submitted issue, not evidence of the required personal classmate session.
+[RAG issue #3](https://github.com/mtm5913/RAG-Research/issues/3), opened by `dan38-cmyk` at `2026-12-07T02:49:18Z` (December 6 Eastern), reports two live questions and identifies a misleading evidence panel. It says AI operated the test browser at Daniel's request. The initial record therefore left personal participation pending. On December 7 Megan clarified that Daniel checked alongside AI. Together with the posted same-task PASS comment below, this establishes the user-reported peer co-review/retry; it does not recast AI browser operation as Daniel's solo operation.
 
 Before: a correct handheld refusal still displayed four retrieved candidates under “Keep the evidence in sight” without saying they did not answer the question. The supported question also mixed an uncited waterfall passage with its cited night-sky passages.
 
@@ -43,8 +43,14 @@ App version: [e5be09c](https://github.com/mtm5913/RAG-Research/tree/e5be09c). [D
 
 [App/setup instructions](../app/README.md) · [Scoped server operations](../app/deploy/README.md) · [Existing source/permissions record](https://mtm5913.github.io/RAG-Research/sources.html#checked-release-permissions-2026-12-02).
 
-## Required human retry — pending
+## Submitted same-task recheck — verified December 7
 
-Ask Daniel personally to type the same two questions into the live app. For the handheld question, ask whether the result clearly says there is no supported setting and what the collapsed candidates mean. For the supported question, ask him to identify a cited passage, open its source, and distinguish the uncited candidate. Record date/device, what he actually did/found and any remaining confusion, preferably in issue #3. Do not coach him by telling him what to conclude.
+[`dan38-cmyk` recheck comment](https://github.com/mtm5913/RAG-Research/issues/3#issuecomment-7470737343), posted at `2026-12-07T03:23:22Z` (December 6 Eastern), reports **PASS** for the deployed defect fix. Both exact original questions were submitted through the live form. The handheld question still refused unsupported settings and clearly labeled/collapsed four non-supporting candidates. The starry-sky question retained the checklist, separated three cited night-sky passages from one uncited candidate, and its citation opened successfully.
 
-Keep issue #3 open until that observation is supplied and any remaining problem is addressed. No personal retry result or rubric completion is claimed here. AI implemented/deployed this fix and performed the technical checks; Megan supplied the project decisions and the feedback link.
+The comment explicitly says AI submitted the live questions and inspected the returned passages/interface at Daniel's request. Megan clarified December 7: “he checked it alongside the ai”. Record the peer walkthrough/retry as completed co-review, with the original AI-operation attribution intact. This does not claim independent solo operation, fresh free-form model prose or comprehensive answer accuracy. Megan authorized closing the resolved UI issue.
+
+## Peer outcome — complete as co-review
+
+The same two tasks were rechecked; the submitted result reports that the unsupported case remains a refusal with clearly separated candidates and that the supported checklist and citation access work. Daniel's participation alongside AI is based on Megan's December 7 clarification, not on an independently observed solo session. Do not invent a device, additional comments or a broader comprehension finding.
+
+No further peer walkthrough is pending for this issue. The reported UI defect can be closed on the strength of the linked same-task recheck and Megan's authorization. AI implemented/deployed the fix and performed this chat's technical checks; Megan supplied the project decisions, feedback link and co-review clarification. Completion of this trace is not a guarantee of a particular rubric score.

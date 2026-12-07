@@ -1,8 +1,8 @@
 # Research index
 
-[Improve — evidence-panel fix and actual AI retest; personal classmate retry pending](#improve-2026-12-06)
+[Improve — resolved UI defect and completed peer co-review/retry with AI assistance](#improve-2026-12-06)
 
-**2. Individual RAG app + technical research — evolving individual record, updated December 6, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
+**2. Individual RAG app + technical research — evolving individual record, updated December 7, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
 
 [Checked Release — December 2: restart, repeat import, live questions, citations, permissions, setup and version](#checked-release-2026-12-02)
 
@@ -141,11 +141,11 @@ The hosted server/pipeline file hashes match the linked application source basel
 
 ## Improve — December 6, 2026 {#improve-2026-12-06}
 
-**2. RAG app + technical research. Useful fix deployed; personal classmate walkthrough/retry pending.**
+**2. RAG app + technical research. UI defect resolved; peer walkthrough/retry completed alongside AI, as clarified by Megan on December 7.**
 
 [Final hosted app](https://fieldlight.megan373lab.xyz) · [App fix/version e5be09c](https://github.com/mtm5913/RAG-Research/commit/e5be09c) · [Submitted issue #3](https://github.com/mtm5913/RAG-Research/issues/3) · [Detailed change/check record](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evidence-panel-2026-12-06.md) · [Current evaluation](./experiments#improve-evaluation-2026-12-06) · [Setup](https://github.com/mtm5913/RAG-Research/blob/main/app/README.md).
 
-**Observed issue:** the correct refusal still displayed four passages without distinguishing them as non-supporting candidates. Successful guidance mixed cited night-sky passages with an uncited waterfall passage. Daniel's issue explicitly says AI operated the browser at his request; it does not establish a personal human walkthrough or retry.
+**Observed issue:** the correct refusal still displayed four passages without distinguishing them as non-supporting candidates. Successful guidance mixed cited night-sky passages with an uncited waterfall passage. Daniel's issue identifies AI as the browser operator. On December 7 Megan clarified that Daniel personally checked the results alongside AI; the review is therefore recorded as peer co-review with AI operation, not an independent solo walkthrough.
 
 **Decision / fix:** label the refusal's candidates as insufficient to answer the question and collapse them; separate cited passages from additional uncited candidates on successful answers. Preserve refusal behavior, answer text, original links and conditional guidance. Citation labels are not a correctness guarantee.
 
@@ -156,6 +156,8 @@ The hosted server/pipeline file hashes match the linked application source basel
 
 **Checked:** six new evidence-grouping tests plus the existing 21 pipeline and 10 HTTP tests passed locally; [CI run 47739685409](https://github.com/mtm5913/RAG-Research/actions/runs/47739685409) passed. These automated tests use no live providers. The separate hosted AI checks above used the live form after the scoped Fieldlight deployment. Raw browser captures, evaluation and deployment/version evidence are linked in the detailed record.
 
-**Still required:** Daniel personally tries the same tasks after the fix and reports what he found, with date/device and any confusion. Issue #3 remains open. AI testing and Daniel-requested AI feedback do not replace the assignment's real-classmate session. No successful human retry is invented.
+**Peer retry and outcome:** [`dan38-cmyk` reported PASS](https://github.com/mtm5913/RAG-Research/issues/3#issuecomment-7470737343) for both exact original live questions: refusal/candidate labeling and supported checklist/citation access worked. The comment attributes browser operation to AI at Daniel's request; Megan's December 7 clarification confirms Daniel checked alongside AI. The peer walkthrough/retry is complete as a co-review. Megan authorized closing the resolved UI defect. No independent solo operation or broad answer-accuracy guarantee is claimed.
+
+**Next:** retain the issue → fix → same-question PASS trace and broaden relevance/source-support checks. No further walkthrough is pending for this reported defect. The participant clarification is user-reported; the original comment's AI-operation attribution remains visible rather than being rewritten.
 
 [1. Portfolio + career research — Improve record](https://mtm5913.github.io/Career-Research/plan.html#improve-december-6-2026)

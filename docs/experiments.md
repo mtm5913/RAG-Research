@@ -2,7 +2,7 @@
 
 ## Improve evaluation — December 6, 2026 {#improve-evaluation-2026-12-06}
 
-[Issue #3](https://github.com/mtm5913/RAG-Research/issues/3) identified evidence-panel ambiguity. Its test browser was AI-operated at Daniel's request. [Fix e5be09c](https://github.com/mtm5913/RAG-Research/commit/e5be09c) changes presentation, not retrieval/answer content. The two exact issue questions were repeated live by AI after deployment:
+[Issue #3](https://github.com/mtm5913/RAG-Research/issues/3) identified evidence-panel ambiguity. Its test browser was AI-operated at Daniel's request; Megan clarified December 7 that Daniel checked alongside AI. [Fix e5be09c](https://github.com/mtm5913/RAG-Research/commit/e5be09c) changes presentation, not retrieval/answer content. The two exact issue questions were also repeated live by this implementation chat's AI after deployment:
 
 | Exact question | Observed outcome / failure criterion |
 | --- | --- |
@@ -11,7 +11,7 @@
 
 [Machine-readable observation summary](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evaluation-2026-12-06.json) · [Full actual checks and captures](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evidence-panel-2026-12-06.md) · [Improve index](./overview#improve-2026-12-06).
 
-**Personal classmate retry: pending.** These are two hosted AI verification cases, not proof of human understanding or broad quality. Keep Daniel's actual walkthrough/retry distinct from this record; no personal observation is claimed.
+**Completed peer co-review/retry:** [Exact PASS comment by `dan38-cmyk`](https://github.com/mtm5913/RAG-Research/issues/3#issuecomment-7470737343), verified December 7, confirms both same-task UI checks passed. The comment explicitly says AI operated the browser at Daniel's request. Megan clarified December 7 that he checked alongside AI, so the peer walkthrough/retry is complete as co-review, not independent solo browser operation. The reported defect is resolved; no further peer walkthrough is pending for it. These bounded results do not establish broad answer quality.
 
 **Status:** a real, isolated Qdrant embedding/retrieval smoke test was executed November 14, 2026. Megan subsequently supplied successful terminal output for Qdrant authentication, Groq generation and the combined synthetic retrieval/generation pipeline. These are user-reported executed results. Megan also supplied a real-source pilot response. The five-case evaluation suite remains planned; the single observed real-source case is reviewed below.
 
