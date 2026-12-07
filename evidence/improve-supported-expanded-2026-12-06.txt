@@ -1,0 +1,106 @@
+Browser tab: 1, Title: "Fieldlight — Photography assistant", URL: "https://fieldlight.megan373lab.xyz/".
+0 AXWebArea Fieldlight — Photography assistant, URL: fieldlight.megan373lab.xyz/
+	1 container
+		2 link Description: Fieldlight home, Value: fieldlight.megan373lab.xyz/
+		3 text PHOTOGRAPHY ASSISTANT PROTOTYPE
+		4 text ● Live · Qdrant + Groq
+	5 container
+		6 text LESS GUESSWORK. MORE EXPLORING.
+		7 heading A little light on your next shot., Value: 1
+			8 text A little light on
+			9 text your next 
+			10 text shot.
+		11 container
+			12 text Ask about your settings. Understand the why.
+			13 text Keep the source in sight.
+		14 text Night skies
+		15 text Landscapes
+		16 text Tripod-based General guidance
+		17 container What are you trying to capture?
+			18 text 01 / ASK YOUR NEXT SHOT STARTS HERE
+			19 heading What are you trying to capture?, Value: 2, ID: ask-title
+				20 text What are you trying to capture?
+			21 container question-form
+				22 text Your photography question
+				23 text entry area (settable) Your photography question, Value: What starting settings could I try for a starry sky with a tripod?, ID: question
+				44 text 66 / 1,000
+				25 button Find guidance , ID: ask-button
+			26 text OR EXPLORE A SAVED EXAMPLE
+			27 button Starry-sky checklist ↗
+			28 button R1 menu question ↗
+			29 button Outside the source ↗
+			30 text Saved examples replay an earlier test, including its limitations. They make no live AI requests.
+		31 container A small field guide. A clear starting point.
+			32 text IN YOUR FIELD GUIDE
+			33 heading A small field guide. A clear starting point., Value: 2, ID: field-title
+				34 text A small field guide.
+				35 text A clear starting point.
+			36 text Two NPS guides cover night-sky experiments and landscape fundamentals: waterfall blur, aperture, composition and golden-hour light. General guidance, not EOS R1 procedures.
+			37 link Description: Night-sky source , Value: home.nps.gov/articles/000/night-skies-photography-acadia.htm
+			38 link Description: Landscape fundamentals ↗, Value: home.nps.gov/articles/photographyguide.htm, ID: additional-source
+			39 text 02
+			40 text articles
+			41 text 07
+			42 text  passages
+		45 container Your starting point, ID: result
+			46 text 02 / EXPLORE
+			47 text LIVE RESPONSE
+			48 heading Your starting point, Value: 2, ID: result-title
+				49 text Your starting point
+			50 text What starting settings could I try for a starry sky with a tripod?
+			51 text General photography guidance paraphrased from NPS. Not verified EOS R1 procedures or guaranteed settings. Night-sky long exposures assume a tripod.
+			52 container answer
+				53 text General NPS photography guidance, paraphrased; starting points to explore, not a verified EOS R1 recipe.
+				54 content list
+					55 container
+						56 AXListMarker • 
+						57 text Equipment:  For basic night-sky photography, the NPS article lists a digital camera with manual controls, a wide-angle lens and a sturdy tripod. 
+						58 button Read passage PHOTO-05-C01
+					59 container
+						60 AXListMarker • 
+						61 text Mode:  It recommends manual shooting mode. 
+						62 button Read passage PHOTO-05-C01
+					63 container
+						64 AXListMarker • 
+						65 text Experimental settings:  NPS suggests opening the lens as wide as it allows, mentioning f/1.4 to f/3.5; beginning at ISO 400 and increasing as needed; and experimenting with exposures of 10 to 20 seconds. 
+						66 button Read passage PHOTO-05-C02
+					67 container
+						68 AXListMarker • 
+						69 text Star trails:  Longer exposures can produce star trails as Earth rotates. 
+						70 button Read passage PHOTO-05-C02
+					71 container
+						72 AXListMarker • 
+						73 text White balance and release:  NPS suggests automatic white balance and a two-to-five-second self-timer, a remote release, or a compatible smartphone. 
+						74 button Read passage PHOTO-05-C03
+					75 container
+						76 AXListMarker • 
+						77 text Focus:  With camera and tripod positioned, manually focus using a distant bright light, such as a star, streetlight or house. 
+						78 button Read passage PHOTO-05-C03
+				79 text For tripod-based night-sky experiments only. The suggested exposure range does not guarantee the absence of star trails.
+			80 text Checklist text comes from checked source-derived paraphrases. Review relevance, completeness and the original source; selected evidence can still be incomplete or inappropriate.
+			81 heading Check the answer against its sources, Value: 3, ID: evidence-title
+				82 text Check the answer against its sources
+			83 text 3 cited · 1 other candidates
+			84 text Passages cited in the answer are separated from other retrieved candidates. A citation is not proof: expand the paraphrase and compare it with the original article.
+			85 container sources
+				86 container Passages cited in this answer
+					87 heading Passages cited in this answer, Value: 4, ID: cited-evidence-title
+						88 text Passages cited in this answer
+					97 container
+						98 button (expanded) PHOTO-05-C02 · Set Up (suggested settings), Secondary Actions: Collapse
+							99 text PHOTO-05-C02 · Set Up (suggested settings)
+						100 text NPS suggests opening the lens as wide as it allows, mentioning f/1.4 to f/3.5; beginning at ISO 400 and increasing as needed; and experimenting with exposures of 10 to 20 seconds. Longer exposures can produce star trails as Earth rotates.
+						101 link Description: Open original NPS article ↗, Value: home.nps.gov/articles/000/night-skies-photography-acadia.htm
+					91 button (collapsed) PHOTO-05-C01 · Equipment List; Set Up (manual mode), Secondary Actions: Expand
+						92 text PHOTO-05-C01 · Equipment List; Set Up (manual mode)
+					93 button (collapsed) PHOTO-05-C03 · Set Up (white balance, release and focus), Secondary Actions: Expand
+						94 text PHOTO-05-C03 · Set Up (white balance, release and focus)
+				102 container
+					103 button (expanded) Other retrieved candidates — not cited (1), Secondary Actions: Collapse
+						104 text Other retrieved candidates — not cited (1)
+					105 text These passages were retrieved but are not cited in the displayed answer. They may be irrelevant to your question.
+					106 button (collapsed) PHOTO-06-C02 · Adjust Your Settings — Shutter speed, Secondary Actions: Expand
+						107 text PHOTO-06-C02 · Adjust Your Settings — Shutter speed
+		43 text fieldlight.  A photography research prototype. Made for curiosity. Grounded in sources.
+
+The focused UI element is 103 button (expanded) Other retrieved candidates — not cited (1), Secondary Actions: Collapse

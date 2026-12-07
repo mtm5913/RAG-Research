@@ -1,5 +1,7 @@
 # Separate course-server deployment
 
+**Current app release, December 6:** `/home/deploy/fieldlight/releases/improve-e5be09c`, image `fieldlight:improve-e5be09c`. [Deployment receipt](../../evidence/improve-deployment-2026-12-06.json) · [Actual UI retest](../../evidence/improve-evidence-panel-2026-12-06.md). This evidence-panel release reused existing private mounts/configuration, changed only Fieldlight's app container, and kept the prior release/image available. Earlier staging/Checked Release identifiers below are historical.
+
 Deployed at https://fieldlight.megan373lab.xyz . Public HTTPS, supported answer, citation expansion and insufficient-evidence response verified. The staging/setup notes below describe the reproducible procedure. Existing repositories and services were not changed.
 
 ## Checked Release operations

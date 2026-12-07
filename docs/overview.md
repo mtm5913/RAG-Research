@@ -1,6 +1,8 @@
 # Research index
 
-**2. Individual RAG app + technical research — evolving individual record, updated December 2, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
+[Improve — evidence-panel fix and actual AI retest; personal classmate retry pending](#improve-2026-12-06)
+
+**2. Individual RAG app + technical research — evolving individual record, updated December 6, 2026.** This notebook is separate from the portfolio research site. Link it under section 2 of the existing combined individual record; it is not an additional submission report.
 
 [Checked Release — December 2: restart, repeat import, live questions, citations, permissions, setup and version](#checked-release-2026-12-02)
 
@@ -136,3 +138,24 @@ The hosted server/pipeline file hashes match the linked application source basel
 **Next:** Broaden retrieval relevance/source-support questions, maintain the source-permission assessment, and record a real useful peer change and retest at Improve.
 
 [1. Portfolio + career research — Checked Release record](https://mtm5913.github.io/Career-Research/plan.html#checked-release-december-2-2026)
+
+## Improve — December 6, 2026 {#improve-2026-12-06}
+
+**2. RAG app + technical research. Useful fix deployed; personal classmate walkthrough/retry pending.**
+
+[Final hosted app](https://fieldlight.megan373lab.xyz) · [App fix/version e5be09c](https://github.com/mtm5913/RAG-Research/commit/e5be09c) · [Submitted issue #3](https://github.com/mtm5913/RAG-Research/issues/3) · [Detailed change/check record](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evidence-panel-2026-12-06.md) · [Current evaluation](./experiments#improve-evaluation-2026-12-06) · [Setup](https://github.com/mtm5913/RAG-Research/blob/main/app/README.md).
+
+**Observed issue:** the correct refusal still displayed four passages without distinguishing them as non-supporting candidates. Successful guidance mixed cited night-sky passages with an uncited waterfall passage. Daniel's issue explicitly says AI operated the browser at his request; it does not establish a personal human walkthrough or retry.
+
+**Decision / fix:** label the refusal's candidates as insufficient to answer the question and collapse them; separate cited passages from additional uncited candidates on successful answers. Preserve refusal behavior, answer text, original links and conditional guidance. Citation labels are not a correctness guarantee.
+
+| Same question from the submitted issue | Actual hosted AI retest |
+| --- | --- |
+| What shutter speed should I use for a handheld low-light landscape on the EOS R1? | Refusal retained, no invented numeric setting. “No supporting answer found” and four explicitly labeled collapsed candidates. [Screenshot](/improve-refusal-2026-12-06.jpg). |
+| What starting settings could I try for a starry sky with a tripod? | Useful checklist retained. C01/C02/C03 cited passages separated from the uncited waterfall candidate. Citation and group controls worked with Enter; correct original source link remained. [Screenshot](/improve-supported-2026-12-06.jpg). |
+
+**Checked:** six new evidence-grouping tests plus the existing 21 pipeline and 10 HTTP tests passed locally; [CI run 47739685409](https://github.com/mtm5913/RAG-Research/actions/runs/47739685409) passed. These automated tests use no live providers. The separate hosted AI checks above used the live form after the scoped Fieldlight deployment. Raw browser captures, evaluation and deployment/version evidence are linked in the detailed record.
+
+**Still required:** Daniel personally tries the same tasks after the fix and reports what he found, with date/device and any confusion. Issue #3 remains open. AI testing and Daniel-requested AI feedback do not replace the assignment's real-classmate session. No successful human retry is invented.
+
+[1. Portfolio + career research — Improve record](https://mtm5913.github.io/Career-Research/plan.html#improve-december-6-2026)

@@ -2,6 +2,8 @@
 
 Separate from the VitePress research site. Python standard library only; no install needed.
 
+**December 6 evidence-panel release:** [e5be09c](https://github.com/mtm5913/RAG-Research/tree/e5be09c) is deployed at the same Fieldlight URL. Cited passages are separated from uncited candidates; refusals collapse candidates and label the missing support. [Actual issue/fix/AI retest and pending personal retry](../evidence/improve-evidence-panel-2026-12-06.md). Run `node --test app/test_evidence.mjs` on Node 24 for the six no-provider grouping regressions, alongside the existing Python checks. This is an interface change, not a new corpus/model or broader accuracy claim.
+
 **Current hosted prototype:** https://fieldlight.megan373lab.xyz . Local startup instructions below remain useful; historical statements about pending deployment/strict-mode checks are superseded by the dated [December 2 Checked Release evidence](../evidence/checked-release-2026-12-02.md).
 
 ## Checked Release reproduction

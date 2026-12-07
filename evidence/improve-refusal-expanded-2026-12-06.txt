@@ -1,0 +1,72 @@
+Browser tab: 1, Title: "Fieldlight — Photography assistant", URL: "https://fieldlight.megan373lab.xyz/".
+0 AXWebArea Fieldlight — Photography assistant, URL: fieldlight.megan373lab.xyz/
+	1 container
+		2 link Description: Fieldlight home, Value: fieldlight.megan373lab.xyz/
+		3 text PHOTOGRAPHY ASSISTANT PROTOTYPE
+		4 text ● Live · Qdrant + Groq
+	5 container
+		6 text LESS GUESSWORK. MORE EXPLORING.
+		7 heading A little light on your next shot., Value: 1
+			8 text A little light on
+			9 text your next 
+			10 text shot.
+		11 container
+			12 text Ask about your settings. Understand the why.
+			13 text Keep the source in sight.
+		14 text Night skies
+		15 text Landscapes
+		16 text Tripod-based General guidance
+		17 container What are you trying to capture?
+			18 text 01 / ASK YOUR NEXT SHOT STARTS HERE
+			19 heading What are you trying to capture?, Value: 2, ID: ask-title
+				20 text What are you trying to capture?
+			21 container question-form
+				22 text Your photography question
+				23 text entry area (settable) Your photography question, Value: What shutter speed should I use for a handheld low-light landscape on the EOS R1?, ID: question
+				44 text 81 / 1,000
+				25 button Find guidance , ID: ask-button
+			26 text OR EXPLORE A SAVED EXAMPLE
+			27 button Starry-sky checklist ↗
+			28 button R1 menu question ↗
+			29 button Outside the source ↗
+			30 text Saved examples replay an earlier test, including its limitations. They make no live AI requests.
+		31 container A small field guide. A clear starting point.
+			32 text IN YOUR FIELD GUIDE
+			33 heading A small field guide. A clear starting point., Value: 2, ID: field-title
+				34 text A small field guide.
+				35 text A clear starting point.
+			36 text Two NPS guides cover night-sky experiments and landscape fundamentals: waterfall blur, aperture, composition and golden-hour light. General guidance, not EOS R1 procedures.
+			37 link Description: Night-sky source , Value: home.nps.gov/articles/000/night-skies-photography-acadia.htm
+			38 link Description: Landscape fundamentals ↗, Value: home.nps.gov/articles/photographyguide.htm, ID: additional-source
+			39 text 02
+			40 text articles
+			41 text 07
+			42 text  passages
+		45 container A little more evidence needed, ID: result
+			46 text 02 / EXPLORE
+			47 text LIVE RESPONSE
+			48 heading A little more evidence needed, Value: 2, ID: result-title
+				49 text A little more evidence needed
+			50 text What shutter speed should I use for a handheld low-light landscape on the EOS R1?
+			51 text General photography guidance paraphrased from NPS. Not verified EOS R1 procedures or guaranteed settings. Night-sky long exposures assume a tripod.
+			52 text The available source does not provide enough evidence for this question. It contains selected general photography guidance, not exact EOS R1 procedures or numeric settings for every scene.
+			53 text Checklist text comes from checked source-derived paraphrases. Review relevance, completeness and the original source; selected evidence can still be incomplete or inappropriate.
+			54 heading No supporting answer found, Value: 3, ID: evidence-title
+				55 text No supporting answer found
+			56 text 4 candidates · no supported answer
+			57 text The passages retrieved below do not establish an answer to your question. They are candidates for inspection, not support for a camera setting. No recommendation is supported by this result.
+			58 container
+				59 button (expanded) Show retrieved candidates — no supported answer (4), Secondary Actions: Collapse
+					60 text Show retrieved candidates — no supported answer (4)
+				61 text These candidates did not provide enough evidence to answer the question. Their presence does not establish a recommendation.
+				62 button (collapsed) PHOTO-05-C02 · Set Up (suggested settings), Secondary Actions: Expand
+					63 text PHOTO-05-C02 · Set Up (suggested settings)
+				64 button (collapsed) PHOTO-05-C01 · Equipment List; Set Up (manual mode), Secondary Actions: Expand
+					65 text PHOTO-05-C01 · Equipment List; Set Up (manual mode)
+				66 button (collapsed) PHOTO-05-C03 · Set Up (white balance, release and focus), Secondary Actions: Expand
+					67 text PHOTO-05-C03 · Set Up (white balance, release and focus)
+				68 button (collapsed) PHOTO-06-C02 · Adjust Your Settings — Shutter speed, Secondary Actions: Expand
+					69 text PHOTO-06-C02 · Adjust Your Settings — Shutter speed
+		43 text fieldlight.  A photography research prototype. Made for curiosity. Grounded in sources.
+
+The focused UI element is 59 button (expanded) Show retrieved candidates — no supported answer (4), Secondary Actions: Collapse

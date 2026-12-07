@@ -1,5 +1,18 @@
 # Experiments & checks
 
+## Improve evaluation — December 6, 2026 {#improve-evaluation-2026-12-06}
+
+[Issue #3](https://github.com/mtm5913/RAG-Research/issues/3) identified evidence-panel ambiguity. Its test browser was AI-operated at Daniel's request. [Fix e5be09c](https://github.com/mtm5913/RAG-Research/commit/e5be09c) changes presentation, not retrieval/answer content. The two exact issue questions were repeated live by AI after deployment:
+
+| Exact question | Observed outcome / failure criterion |
+| --- | --- |
+| What shutter speed should I use for a handheld low-light landscape on the EOS R1? | Passed for this run: refusal retained without numeric advice; four candidates collapsed and explicitly not support for an answer. Fail if a candidate looks like a supported handheld setting or a number is invented. |
+| What starting settings could I try for a starry sky with a tripod? | Passed for this run: useful checklist, C01/C02/C03 cited separately from uncited PHOTO-06-C02; C02 citation and original URL still accessible. Fail if uncited material appears as cited support, citations break or conditions disappear. |
+
+[Machine-readable observation summary](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evaluation-2026-12-06.json) · [Full actual checks and captures](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evidence-panel-2026-12-06.md) · [Improve index](./overview#improve-2026-12-06).
+
+**Personal classmate retry: pending.** These are two hosted AI verification cases, not proof of human understanding or broad quality. Keep Daniel's actual walkthrough/retry distinct from this record; no personal observation is claimed.
+
 **Status:** a real, isolated Qdrant embedding/retrieval smoke test was executed November 14, 2026. Megan subsequently supplied successful terminal output for Qdrant authentication, Groq generation and the combined synthetic retrieval/generation pipeline. These are user-reported executed results. Megan also supplied a real-source pilot response. The five-case evaluation suite remains planned; the single observed real-source case is reviewed below.
 
 ## Real-source trace — prepared, not executed

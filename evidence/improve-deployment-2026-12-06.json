@@ -1,0 +1,29 @@
+{
+  "source_commit": "e5be09c",
+  "old_release": "/home/deploy/fieldlight/releases/b760607c9310",
+  "new_release": "/home/deploy/fieldlight/releases/improve-e5be09c",
+  "before": {
+    "container": "3d82e773b48b",
+    "image": "sha256:74697dadd9236a1a8ae07f185fae38dc2aa7ffc110a4765b92e20ba1524534bb",
+    "health": "healthy"
+  },
+  "after": {
+    "container": "2bf733c327b8",
+    "image": "sha256:01ca9a354b4c89e0a7d42fe00f7b617d001b9669bd171d9bb2e9741a45fd2be6",
+    "health": "healthy"
+  },
+  "archive_sha256": "677bd7a5353cda1d0424797bdade72ef783d4bd00efd2219d9fe99e8d0bf3ac8",
+  "static_sha256": {
+    "app/web/app.js": "5ecd4e71ca47991dd2bd13fd2f19723dc2d5d3b6c98c71d4cf36bb4950466058",
+    "app/web/index.html": "696f2c6da1e9a23d9617f902ec9d6c0e60340cacaf532ccb9a8887498bc8a14d",
+    "app/web/style.css": "432e7c4e4501e97fd961c61810dc7dd4560c7b73c2cc53a29184c6c87f86d931"
+  },
+  "collection": {
+    "collection": "photography_expanded_v1",
+    "documents": 2,
+    "passages": 7
+  },
+  "credentials": "existing server files reused, values not read by deployment helper",
+  "other_services": "not restarted",
+  "rollback": "old release and image retained"
+}

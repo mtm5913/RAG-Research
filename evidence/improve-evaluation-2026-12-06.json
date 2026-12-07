@@ -1,0 +1,42 @@
+{
+  "date_eastern": "2026-12-06",
+  "environment": "hosted HTTPS app, live typed questions",
+  "executed_by": "AI",
+  "fix": "e5be09c",
+  "feedback": "https://github.com/mtm5913/RAG-Research/issues/3",
+  "personal_classmate_retry": "pending; not established by AI-operated tests",
+  "scope": "Observed UI outcomes, not raw provider JSON or a broad benchmark",
+  "cases": [
+    {
+      "question": "What shutter speed should I use for a handheld low-light landscape on the EOS R1?",
+      "observed_outcome": "insufficient evidence, no numeric recommendation",
+      "cited_ids": [],
+      "candidate_ids": [
+        "PHOTO-05-C02",
+        "PHOTO-05-C01",
+        "PHOTO-05-C03",
+        "PHOTO-06-C02"
+      ],
+      "candidates_collapsed_initially": true,
+      "explicit_non_support_notice": true,
+      "keyboard_candidate_expansion": "passed",
+      "bounded_check": "passed"
+    },
+    {
+      "question": "What starting settings could I try for a starry sky with a tripod?",
+      "observed_outcome": "live checklist with experimental tripod context",
+      "cited_ids": [
+        "PHOTO-05-C02",
+        "PHOTO-05-C01",
+        "PHOTO-05-C03"
+      ],
+      "candidate_ids": [
+        "PHOTO-06-C02"
+      ],
+      "uncited_group_collapsed_initially": true,
+      "keyboard_C02_citation": "opened correct paraphrase and original NPS URL",
+      "keyboard_candidate_expansion": "passed",
+      "bounded_check": "passed"
+    }
+  ]
+}
