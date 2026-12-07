@@ -71,8 +71,8 @@ The no-overlap version split the settings, release and golden-hour fact units, p
 
 **Decision:** retain the current heading passages for this small extractive checklist. They preserve its required complete fact/context units without duplication and already fit the measured token budget. For larger documents, compare bounded heading-aware chunks and overlapping windows in separate indexes with the same query set before choosing. Do not claim these seven passages establish an optimal strategy for a whole camera manual.
 
-## Changed / checked / next
+[Current research decisions](./research) · [Next steps](./overview#next-steps).
 
-- **Changed:** added a reproducible keyword baseline, live paired retrieval comparison, tokenizer-based structural comparison and raw evidence downloads.
-- **Checked:** seven live queries; six answerable paired retrieval cases; one unsupported-query case; all returned passage texts/URLs matched the local manifest; three chunk representations evaluated against twelve declared units.
-- **Next:** stronger lexical baseline, independent held-out questions, separate indexes for alternative chunkings and larger authorized documents. [Megan’s personal takeaways are now recorded](./research.md#my-takeaways-from-the-technical-research-and-checks). Independent verification and her proposed new source-support check remain separate from these AI-executed results.
+<span id="changed-checked-next"></span>
+
+[Earlier detailed notes](https://github.com/mtm5913/RAG-Research/blob/054490377ef073aec9640c11f35ee0b574107262/docs/comparisons.md) are preserved in the dated archive.
