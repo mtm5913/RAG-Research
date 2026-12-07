@@ -27,6 +27,8 @@ jobs:
         run: python3 scripts/test-rag-pipeline.py
       - name: Check HTTP boundaries (mock providers)
         run: python3 app/test_server.py
+      - name: Check evidence grouping (no provider calls)
+        run: node --test app/test_evidence.mjs
       - run: pnpm install --frozen-lockfile
       - run: pnpm run check
       - uses: actions/upload-pages-artifact@v3

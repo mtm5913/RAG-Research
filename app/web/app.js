@@ -7,6 +7,17 @@ const result = document.querySelector('#result');
 const buttons = [...document.querySelectorAll('button')];
 const citedPassages = new Map();
 
+function evidencePlan(data) {
+  const passages = data.passages || [];
+  const refused = data.status !== 'generated';
+  const citations = new Set([...String(data.answer || '').matchAll(/(?:\[|【)(PHOTO-\d+-C\d+)(?:\]|】)/g)].map(match => match[1]));
+  return {
+    refused,
+    cited: refused ? [] : passages.filter(passage => citations.has(passage.source_id)),
+    candidates: refused ? passages : passages.filter(passage => !citations.has(passage.source_id))
+  };
+}
+
 function setBusy(value) {
   busy = value;
   buttons.forEach(button => button.disabled = value);
@@ -42,8 +53,10 @@ function renderAnswer(text) {
 }
 function render(data) {
   const sources = document.querySelector('#sources'); sources.replaceChildren(); citedPassages.clear();
-  for (const passage of data.passages || []) {
+  const plan = evidencePlan(data);
+  function passageDetail(passage, parent, cited) {
     const detail = document.createElement('details');
+    detail.dataset.sourceId = passage.source_id;
     const summary = document.createElement('summary'); summary.textContent = passage.source_id+' · '+(passage.section || 'Source passage');
     const body = document.createElement('div');
     const paragraph = document.createElement('p'); paragraph.textContent = passage.text;
@@ -56,13 +69,44 @@ function render(data) {
         }
       } catch {}
     }
-    detail.append(summary,body); sources.append(detail); citedPassages.set(passage.source_id,detail);
+    detail.append(summary,body); parent.append(detail);
+    if (cited) citedPassages.set(passage.source_id,detail);
+  }
+  document.querySelector('#evidence-title').textContent = plan.refused ? 'No supporting answer found' : 'Check the answer against its sources';
+  document.querySelector('.source-note').textContent = plan.refused
+    ? 'The passages retrieved below do not establish an answer to your question. They are candidates for inspection, not support for a camera setting. No recommendation is supported by this result.'
+    : 'Passages cited in the answer are separated from other retrieved candidates. A citation is not proof: expand the paraphrase and compare it with the original article.';
+  if (plan.cited.length) {
+    const section = document.createElement('section'); section.className = 'cited-evidence';
+    const heading = document.createElement('h4'); heading.id = 'cited-evidence-title'; heading.textContent = 'Passages cited in this answer';
+    section.setAttribute('aria-labelledby', heading.id); section.append(heading); sources.append(section);
+    for (const passage of plan.cited) passageDetail(passage, section, true);
+  } else if (!plan.refused) {
+    const notice = document.createElement('p'); notice.className = 'source-note'; notice.textContent = 'No retrieved passage is cited in this answer. Treat its support as unverified.'; sources.append(notice);
+  }
+  if (plan.candidates.length) {
+    const group = document.createElement('details'); group.className = 'evidence-candidates';
+    const summary = document.createElement('summary');
+    summary.textContent = plan.refused
+      ? `Show retrieved candidates — no supported answer (${plan.candidates.length})`
+      : `Other retrieved candidates — not cited (${plan.candidates.length})`;
+    const body = document.createElement('div');
+    const notice = document.createElement('p'); notice.textContent = plan.refused
+      ? 'These candidates did not provide enough evidence to answer the question. Their presence does not establish a recommendation.'
+      : 'These passages were retrieved but are not cited in the displayed answer. They may be irrelevant to your question.';
+    body.append(notice);
+    for (const passage of plan.candidates) passageDetail(passage, body, false);
+    group.append(summary, body); sources.append(group);
+  } else if (!plan.cited.length) {
+    const notice = document.createElement('p'); notice.textContent = 'No passages were returned.'; sources.append(notice);
   }
   renderAnswer(data.answer);
   if (data.setup_context) document.querySelector('.context p').textContent = data.setup_context;
   document.querySelector('.review-note').textContent = data.answer_method === 'source_checklist_v1' ? 'Checklist text comes from checked source-derived paraphrases. Review relevance, completeness and the original source; selected evidence can still be incomplete or inappropriate.' : 'Saved prototype test: the original generated explanation may add unsupported details. Check each recommendation against its passage.';
   document.querySelector('#asked-question').textContent = data.question;
-  document.querySelector('#source-count').textContent = `${(data.passages || []).length} passages`;
+  document.querySelector('#source-count').textContent = plan.refused
+    ? `${plan.candidates.length} candidates · no supported answer`
+    : `${plan.cited.length} cited · ${plan.candidates.length} other candidates`;
   document.querySelector('#result-title').textContent = data.status === 'generated' ? 'Your starting point' : 'A little more evidence needed';
   document.querySelector('#result-mode').textContent = data.mode === 'saved_example' ? 'SAVED TEST · NOT LIVE' : 'LIVE RESPONSE';
   result.classList.remove('hidden');
