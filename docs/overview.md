@@ -8,14 +8,8 @@ Fieldlight helps photographers ask about night skies and landscapes and inspect 
 
 ## Find what you need
 
-| Topic | Read it here |
-| --- | --- |
-| What I learned and why I chose vector retrieval | [Research](./research) |
-| Imported documents, permissions and tutorials | [Sources](./sources) |
-| Evaluation, peer feedback, fix and retry | [Checks](./experiments) |
-| Tool alternatives, architecture and resource limits | [Tools & hosting](./tools) |
-| One original source through storage, retrieval and answer | [Source trace](./source-trace) |
-| Measured retrieval and chunking comparisons | [Comparison results](./comparisons) |
+- [Research & sources](./research): learning, choices, permissions and comparisons.
+- [Checks & improvements](./experiments): source trace, actual results and peer fix/retry.
 
 ## Scope and limits
 
@@ -51,7 +45,7 @@ Daniel reviewed the results alongside AI, which operated the browser. Megan clar
 
 [Executed restart, import, citation and release checks](https://github.com/mtm5913/RAG-Research/blob/main/evidence/checked-release-2026-12-02.md).
 
-[Full dated history and raw evidence](./archive).
+[Raw records and history](https://github.com/mtm5913/RAG-Research/tree/main/evidence).
 
 <span id="research-index"></span>
 <span id="start-here"></span>
@@ -67,4 +61,4 @@ Daniel reviewed the results alongside AI, which operated the browser. Megan clar
 <span id="changed-checked-next-1"></span>
 <span id="version-setup-and-limits"></span>
 
-[Earlier detailed notes](https://github.com/mtm5913/RAG-Research/blob/054490377ef073aec9640c11f35ee0b574107262/docs/overview.md) are preserved in the dated archive.
+[Original checkpoint index](https://github.com/mtm5913/RAG-Research/blob/054490377ef073aec9640c11f35ee0b574107262/docs/overview.md) preserves the earlier dated detail.

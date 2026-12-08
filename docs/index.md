@@ -1,5 +1,13 @@
 ---
 layout: page
-title: From a source to a supported answer
+title: Section moved
+search: false
+head:
+  - - meta
+    - name: robots
+      content: noindex
 ---
-<ResearchHome />
+<script setup>
+import LegacyRedirect from './.vitepress/theme/LegacyRedirect.vue'
+</script>
+<LegacyRedirect to="/overview.html" />

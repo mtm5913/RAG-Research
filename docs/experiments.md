@@ -1,4 +1,4 @@
-# Checks
+# Checks & improvements
 
 ## Peer issue → fix → retry {#improve-evaluation-2026-12-06}
 
@@ -15,9 +15,21 @@
 
 [Detailed record and raw captures](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evidence-panel-2026-12-06.md) · [Evaluation JSON](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-evaluation-2026-12-06.json) · [Deployment receipt](https://github.com/mtm5913/RAG-Research/blob/main/evidence/improve-deployment-2026-12-06.json).
 
-## Source-support trace
+## Source-to-answer example {#source-trace}
 
-[Follow one real source through representation, retrieval and answer](./source-trace). That record includes the original location, stored C02 metadata, supported result and the handheld failure criteria. It is the detailed example rather than another copy here.
+::: details One original passage through storage, retrieval and answer
+
+**Executed November 17.** Original: [NPS Acadia night skies](https://home.nps.gov/articles/000/night-skies-photography-acadia.htm), **Set Up**, third settings bullet:
+
+> Choose a shutter speed from 10 to 20 seconds and experiment with different variations to get the best result.
+
+The Equipment List includes a tripod. The stored paraphrase **PHOTO-05-C02** (point 2, document PHOTO-05, section *Set Up — suggested settings*) retains settings and star-trail context with the original URL. Project annotations are separated before selection. [Full stored text/metadata and trace](./source-trace-2026-11-17.json).
+
+**Question:** What starting exposure settings could I try for a starry sky with a tripod?
+
+C02 ranked first. The checklist cited it, treated the range as experimental, kept tripod context and warned that it did not guarantee trail-free stars. Expanding C02 showed the paraphrase and original URL. An unrelated waterfall candidate was retrieved but unused. **Pass for that bounded source-support check**, not proof of optimal exposure or general accuracy. [Actual screenshot](./supported-source-trace-2026-11-17.png).
+
+:::
 
 ## Release checks — December 2 {#release-checks-december-2}
 
@@ -37,13 +49,13 @@ The two live UI runs above are separate from CI. Saved-example buttons replay la
 
 ## Comparison evidence
 
-[Retrieval and chunking comparison results](./comparisons) contain the exact questions, expected evidence, measurements and caveats.
+[Measured comparison results and raw evidence](./research#comparison-results).
 
 ## Remaining checks
 
 Broader relevance, ambiguous/compound questions, stronger baselines, alternative indexes and load/failure behavior need more evidence. These observed results do not establish general reliability.
 
-[Older failures, repairs and checkpoint records](./archive).
+[Older failures, repairs and checkpoint records](https://github.com/mtm5913/RAG-Research/blob/0544903/docs/experiments.md).
 
 <span id="experiments-checks"></span>
 <span id="real-source-trace-—-prepared-not-executed"></span>
