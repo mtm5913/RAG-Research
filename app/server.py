@@ -71,7 +71,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(403, {'error': 'Host not allowed.'})
         if self.path == '/api/config':
             return self.send(200, {'mode': 'live' if self.server.query else 'preview', 'token': self.server.csrf, 'answer_method': 'source_checklist_v1', 'expanded': rag.active_collection() == 'photography_expanded_v1'})
-        files = {'/': ('index.html', 'text/html; charset=utf-8'), '/app.js': ('app.js', 'text/javascript; charset=utf-8'), '/style.css': ('style.css', 'text/css; charset=utf-8')}
+        files = {'/': ('index.html', 'text/html; charset=utf-8'), '/app.js': ('app.js', 'text/javascript; charset=utf-8'), '/style.css': ('style.css', 'text/css; charset=utf-8'), '/favicon.png': ('favicon.png', 'image/png')}
         if self.path not in files:
             return self.send(404, {'error': 'Page not found.'})
         name, mime = files[self.path]

@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 stage=Path(tempfile.mkdtemp(prefix='fieldlight-deploy-'))
-files=['app/server.py','app/web/index.html','app/web/style.css','app/web/app.js','app/deploy/Dockerfile','scripts/ask-photography.py','docs/public/photography-evaluation-round-3.json']
+files=['app/server.py','app/web/index.html','app/web/style.css','app/web/app.js','app/web/favicon.png','app/deploy/Dockerfile','scripts/ask-photography.py','docs/public/photography-evaluation-round-3.json']
 for name in files:
  target=stage/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,target)
 shutil.copyfile(ROOT/'app/deploy/compose.yaml',stage/'compose.yaml')
